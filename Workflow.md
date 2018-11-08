@@ -1,0 +1,5 @@
+- create migration : $ knex migrate:make create_xxx_table
+- create model & validation
+- seed
+- create routing
+- create controller
